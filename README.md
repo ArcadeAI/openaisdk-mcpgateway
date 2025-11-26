@@ -12,16 +12,10 @@ Email follow-up checker that analyzes your Gmail inbox and identifies emails nee
 
 ```bash
 npm install
+cp env.example .env
 ```
 
-Create `.env`:
-
-```bash
-OPENAI_API_KEY=sk-...
-ARCADE_API_KEY=arc_...
-ARCADE_GATEWAY_URL=https://api.arcade.dev/mcp/your-gateway-slug
-ARCADE_USER_ID=user@example.com
-```
+Edit `.env` with your credentials.
 
 ## Run
 
